@@ -1,6 +1,5 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import WhyChooseUs from "../components/WhyChooseUs";
 import aboutImage from "../Images/2f16b11a605f0ad4cf5af255dc390cbe473aed7d.jpg";
 import "./AboutPage.css";
 
@@ -8,28 +7,36 @@ const AboutPage = () => {
   return (
     <div className="about-page">
       <section className="about-hero">
-        <div className="about-hero__inner">
-          <div className="about-hero__content">
-            <span className="about-hero__badge">About Kevalon Technology</span>
-            <h1 className="about-hero__title">
-              We make technology work for ambitious businesses.
-            </h1>
-            <p className="about-hero__text">
-              Kevalon Technology delivers custom digital solutions that help startups and enterprises grow. From web and mobile apps to AI-enabled platforms, we build modern products with strong performance, security, and user experience.
+        <div
+         className="about-hero__container">
+          <div className="about-hero__top">
+            <span className="about-hero__badge">
+              <span className="about-hero__badge-dot"></span>
+              A partner committed to your success
+            </span>
+            <h2 className="about-hero__section-title">Why Choose Kevalon Technology</h2>
+            <p className="about-hero__subtitle">
+              Trusted IT partner for startups and enterprises across Ahmedabad, Gujarat, and India.
             </p>
-            <div className="about-hero__buttons">
-              <Link to="/contact" className="about-btn about-btn--primary">
-                Contact Us
-              </Link>
-              <Link to="/services" className="about-btn about-btn--secondary">
-                Explore Services
-              </Link>
-            </div>
           </div>
 
-          <div className="about-hero__visual">
-            <div className="about-hero__card">
-              <img src={aboutImage} alt="Team collaborating on a project" />
+          <div className="about-hero__inner">
+            <div className="about-hero__visual">
+              <div className="about-hero__card">
+                <img src={aboutImage} alt="Team collaborating on a project" />
+              </div>
+            </div>
+
+            <div className="about-hero__content">
+              <h1 className="about-hero__title">We Always Make The Best</h1>
+              <p className="about-hero__text">
+                At Kevalon Technology, we transform ideas into powerful technology experiences through smart design and development.
+              </p>
+              <div className="about-hero__buttons">
+                <Link to="/contact" className="about-btn about-btn--primary">
+                  Contact Us
+                </Link>
+              </div>
             </div>
           </div>
         </div>
@@ -65,8 +72,6 @@ const AboutPage = () => {
           </div>
         </div>
       </section>
-
-      
     </div>
   );
 };
