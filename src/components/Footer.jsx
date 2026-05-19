@@ -72,9 +72,9 @@ const Footer = () => {
                 <i className="bi bi-geo-alt me-3 fs-5"></i>
                 <div>
                   <strong>Office</strong>
-                  <p className="mb-0">204, 2nd Floor, Yash Aqua</p>
-                  <p className="mb-0">Vijay Cross Road, Navrangpura</p>
-                  <p className="mb-0">Ahmedabad, Gujarat - 380009</p>
+                  <p className="mb-0">913, Solaris Business Hub</p>
+                  <p className="mb-0">Parshwanath jain BRTS, Bhuyangdev</p>
+                  <p className="mb-0">Ahmedabad, Gujarat</p>
                 </div>
               </div>
             </div>

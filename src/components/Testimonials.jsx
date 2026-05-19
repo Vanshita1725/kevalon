@@ -5,7 +5,7 @@ import './Testimonials.css';
 // Using local images from the Images folder
 import TestimonialImg1 from '../Images/bc05e3d81d431660394a35aab11c47fe399ea367.jpg';
 import TestimonialImg2 from '../Images/c0ff1c6069579eccf787d1ce2948712b02b542ea.jpg';
-import TestimonialImg3 from '../Images/2f16b11a605f0ad4cf5af255dc390cbe473aed7d.jpg';
+import TestimonialImg3 from '../Images/9821f6c9c1254c0ebc4202176504533254e64ac9.jpg';
 
 const Testimonials = () => {
   const testimonialsData = [
